@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- 'edge' should be lowercase -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER FORECASTING WITH HTML CSS AND JAVASCRIPT</title>
+    <link rel="stylesheet" href="style.css"> <!-- Fixed typo in 'stylesheet' -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="search-box">
+            <i class="bx bx-map"></i> <!-- You can keep this or switch it with another icon -->
+            <input type="text" placeholder="Enter your location" id="location-input">
+            <button class="bx bx-search" id="search-btn"></button> <!-- Search icon for the button -->
+        </div>
+        <p class="city-hide">city hide</p>
+
+        <div class="weather-box">
+            <div class="info-weather">
+                <div class="weather">
+                    <img src="cloud.png" alt="Weather Icon" id="weather-icon">
+                    <p class="temperature" id="temperature">0<span>&#176;C</span></p> <!-- Corrected the degree symbol -->
+                    <p class="description" id="weather-description">broken clouds</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="weather-details">
+        <div class="humidity">
+            <i class="bx bx-water"></i>
+            <div class="text">
+                <div class="info-humidity">
+                    <span id="humidity">0%</span>
+                </div>
+                <p>HUMIDITY</p>
+            </div>
+        </div>
+
+        <div class="wind">
+            <i class="bx bx-wind"></i>
+            <div class="text">
+                <div class="info-wind">
+                    <span id="wind-speed">0 cm/h</span> <!-- Corrected the unit of wind speed -->
+                </div>
+                <p>Wind Speed</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="not-found" id="not-found">
+        <div class="box"></div>
+        <img src="—Pngtree—triangle fault error 404 page_6637929.png" alt="Location not found"> <!-- Added alt text for accessibility -->
+    </div>
+
+    <script src="script.js"></script> <!-- Properly closed the script tag -->
+</body>
+
+</html>
